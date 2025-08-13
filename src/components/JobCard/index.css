@@ -1,0 +1,131 @@
+.job-card {
+  background-color: #272727;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+}
+
+.job-card-link {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  margin: 15px;
+}
+
+.logo-title-container-card {
+  display: flex;
+  margin: 10px;
+  align-items: center;
+}
+
+.company-logo-card {
+  width: 70px;
+  height: 70px;
+}
+
+.job-title-card {
+  margin: 0px;
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.rating-container-card {
+  display: flex;
+  align-items: center;
+
+  margin: 8px;
+}
+
+.star-icon-card {
+  color: #fbbf24;
+  width: 22px;
+  height: 22px;
+  margin-right: 5px;
+}
+
+.rating-number-card {
+  margin: 0px;
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.location-package-container-card {
+  display: flex;
+  align-items: center;
+}
+.separator {
+  border: none; /* Remove default border */
+  height: 2.5px; /* Set the thickness of the line */
+  background-color: #cbd5e1; /* Set line color */
+  margin: 16px 0; /* Optional: space around the line */
+}
+
+.icon-type-container-card {
+  display: flex;
+  margin-right: 25px;
+  align-items: center;
+}
+
+.type-icon {
+  color: #ffffff;
+  width: 25px;
+  height: 25px;
+  margin-right: 5px;
+}
+
+.type-text {
+  margin: 0px;
+  font-family: 'Roboto';
+  color: #f8fafc;
+  font-weight: 300;
+  font-size: 18px;
+}
+
+.package-text {
+  margin: 0px;
+  margin-left: auto;
+  font-family: 'Roboto';
+  color: #f8fafc;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.description-heading-card {
+  margin: 0px;
+  margin-left: auto;
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 17px;
+  text-align: left;
+}
+
+.job-description-card {
+  margin: 0px;
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-weight: 300;
+  font-size: 15px;
+  padding-top: 10px;
+}
+
+.title-rating-container-card {
+  margin-left: 10px;
+}
+
+@media (min-width: 768px) {
+  .job-card {
+    width: 90%;
+  }
+}
+
+.description-container {
+  display: flex;
+  justify-content: flex-start;
+}
